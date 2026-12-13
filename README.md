@@ -1,7 +1,13 @@
-# 🎬 Netflix Content Analysis (2016 Dataset)
+# 🎬 Netflix Content Analysis
+
+![Tableau](https://img.shields.io/badge/Tableau-Analytics-E97627)
+
+![Netflix dashboard](Netlfix%202.0.png)
+
+[Open Tableau workbook](Netflix%20Tableau%20Project.twb) · [Alternative dashboard view](Netlfix%20Tableau%20Project.png)
 
 ## 📊 Overview
-This Tableau dashboard explores Netflix’s **content trends, type distribution, and dominant genres** using the 2016 dataset.  
+This Tableau dashboard explores Netflix’s **content trends, type distribution, and dominant genres** using a historical Netflix catalog dataset.  
 It provides an analytical overview of how Netflix’s catalog evolved over time and how movies and TV shows differ in composition and genre focus.
 
 ---
@@ -10,12 +16,12 @@ It provides an analytical overview of how Netflix’s catalog evolved over time 
 - Analyze how the **number of Netflix titles** has changed over the years.  
 - Compare **Movies vs. TV Shows** in terms of volume and growth.  
 - Identify the **top genres** across both categories.  
-- Visualize which content types dominate Netflix’s catalog as of 2016.
+- Visualize which content types dominate Netflix’s catalog in the dataset snapshot.
 
 ---
 
 ## 📈 Key Insights
-- Netflix’s content output **rose sharply after 2010**, peaking between **2018–2019** before slightly declining.  
+- The number of catalog titles grouped by release year **rose sharply after 2010**, peaking between **2018–2019** before slightly declining.  
 - **Movies** make up a larger portion of the catalog than TV shows.  
 - **TV Shows**, though fewer in number, exhibit strong growth and genre diversity post-2015.  
 - **Popular Genres:**  
@@ -42,5 +48,9 @@ It provides an analytical overview of how Netflix’s catalog evolved over time 
 
 ## 🔗 Project Links
 - **📊 Tableau Dashboard:** [View on Tableau Public](https://public.tableau.com/app/profile/paramdeep.nijjer/vizzes)  
-- **💻 GitHub Repository:** [Netflix-Content-Analysis-2016](https://github.com/paramdeepnijjer-blip/Netflix-Content-Analysis-2016)
+- **💻 GitHub Repository:** [Netflix-Content-Analysis](https://github.com/paramdeepnijjer-blip/Netflix-Content-Analysis)
 
+
+## Limitations
+
+Release year is not the same as the date a title was added to Netflix. The historical catalog is not a complete record of Netflix production or current availability. The source CSV is not bundled.
